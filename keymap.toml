@@ -1,0 +1,4 @@
+[keymap]
+f8 = "text.upper"
+f9 = "text.lower"
+f10 = "example.hello"
